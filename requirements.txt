@@ -1,0 +1,9 @@
+torch>=2.0.0
+torchvision>=0.15.0
+numpy<2.0
+matplotlib>=3.5
+tqdm
+tensorboard
+onnx>=1.14.0
+onnxruntime>=1.16.0
+Pillow>=9.0.0
